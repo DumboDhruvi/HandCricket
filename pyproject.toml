@@ -1,0 +1,7 @@
+[project]
+name = "hand-cricket"
+version = "1.0.0"
+description = "Zero-dependency Python CLI HandCricket game with deterministic testable engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"

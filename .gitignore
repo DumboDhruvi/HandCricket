@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Test & lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
